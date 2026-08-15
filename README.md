@@ -1,6 +1,13 @@
 # 📊 Microsoft Excel Mastery: 12-Day Practical Module
 Welcome to my **Microsoft Excel Learning & Practice Repository**. This repository contains a structured, day-by-day practical module covering basic to advanced Excel techniques, custom data visualizers, data cleaning, functions, and VBA macros.
 ---
+
+📥 How to View & Download the Excel Files
+Because .xlsx files contain formatted tables and formulas, follow these quick steps to open and interact with the practice sheets:
+Select a File: Click on any module from the list above (e.g., Day0(Formulas).xlsx).
+Download: Click the View raw or Download button on the top right of the file preview screen.
+Practice: The spreadsheet will automatically download to your device—open it directly in Microsoft Excel to view the formulas and complete the exercises!
+---
 ## 📁 Repository Structure & Daily Notes
 
 | Day File | Focus Area | Key Topics & Functions Covered |
