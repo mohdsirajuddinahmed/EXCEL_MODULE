@@ -4,7 +4,9 @@ Welcome to my **Microsoft Excel Learning & Practice Repository**. This repositor
 
 📥 How to View & Download the Excel Files
 Because .xlsx files contain formatted tables and formulas, follow these quick steps to open and interact with the practice sheets:
-Select a File: Click on any module from the list above (e.g., Day0(Formulas).xlsx).
+First click the EXCEL_MODULE above the Readme.md and now you will see all .xlsx files from Day (0 - 11).
+Select a File: Click on three dots (⋮) at right side of the file from the list of files  (e.g., Day0(Formulas).xlsx)
+as soon as you click three dots (⋮) you will see view file click that then you will get option for download.
 Download: Click the View raw or Download button on the top right of the file preview screen.
 Practice: The spreadsheet will automatically download to your device—open it directly in Microsoft Excel to view the formulas and complete the exercises!
 ---
